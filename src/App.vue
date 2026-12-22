@@ -418,9 +418,8 @@ onBeforeUnmount(() => {
 }
 
 .sheet-modal {
-  width: fit-content;
-  min-width: min(300px, 100%);
-  max-width: min(460px, 100%);
+  width: 100%;
+  max-width: 100%;
   padding: 10px 14px calc(16px + env(safe-area-inset-bottom, 0px));
   border-radius: 22px 22px 0 0;
   display: flex;
@@ -445,6 +444,9 @@ onBeforeUnmount(() => {
   }
 
   .sheet-modal {
+    width: fit-content;
+    min-width: 320px;
+    max-width: 460px;
     border-radius: 18px;
     padding: 14px 16px 16px;
   }

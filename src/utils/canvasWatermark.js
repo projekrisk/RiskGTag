@@ -71,11 +71,11 @@ export async function renderGeotagImage({ imageSource, logoSource, metadata, set
   const shortSide = Math.min(width, height)
   const margin = Math.max(18, Math.round(shortSide * 0.04))
 
-  const timeFontSize = Math.max(36, Math.round(shortSide * 0.095))
-  const dayFontSize = Math.max(16, Math.round(shortSide * 0.036))
-  const dateFontSize = Math.max(14, Math.round(shortSide * 0.03))
-  const bodyFontSize = Math.max(14, Math.round(shortSide * 0.028))
-  const smallFontSize = Math.max(12, Math.round(shortSide * 0.023))
+  const timeFontSize = Math.max(44, Math.round(shortSide * 0.12))
+  const dayFontSize = Math.max(19, Math.round(shortSide * 0.044))
+  const dateFontSize = Math.max(16, Math.round(shortSide * 0.036))
+  const bodyFontSize = Math.max(17, Math.round(shortSide * 0.035))
+  const smallFontSize = Math.max(14, Math.round(shortSide * 0.028))
 
   const iosFont = `-apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif`
   const narrowFont = `"Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif`

@@ -391,15 +391,15 @@ onBeforeUnmount(() => {
 
 .live-time {
   font-family: 'Barlow Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif;
-  font-size: 2.65rem;
+  font-size: 3.2rem;
   font-weight: 400;
-  line-height: 0.95;
+  line-height: 0.92;
   letter-spacing: 0.01em;
 }
 
 .live-divider {
   width: 1.5px;
-  height: 1.9rem;
+  height: 2.35rem;
   background: rgba(255, 255, 255, 0.88);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
   flex-shrink: 0;
@@ -413,20 +413,20 @@ onBeforeUnmount(() => {
 }
 
 .live-day {
-  font-size: 0.98rem;
+  font-size: 1.15rem;
   font-weight: 600;
 }
 
 .live-date {
-  font-size: 0.84rem;
+  font-size: 0.98rem;
   font-weight: 400;
 }
 
 .live-address {
-  font-size: 0.88rem;
+  font-size: 1.02rem;
   font-weight: 500;
   line-height: 1.3;
-  margin-top: 6px;
+  margin-top: 7px;
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
@@ -434,9 +434,9 @@ onBeforeUnmount(() => {
 }
 
 .live-coords {
-  font-size: 0.88rem;
+  font-size: 1.02rem;
   font-weight: 500;
-  margin-top: 3px;
+  margin-top: 4px;
 }
 
 .live-note {
